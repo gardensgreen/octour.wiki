@@ -8,9 +8,9 @@ Routes
 # Song API
 |Verb  |Path                        |Description                |
 |------|----------------------------|---------------------------|
-|GET   |/api/songs/:songId          |Get's song object          |
-|POST  |/api/songs/:songId          |Create's new song object   |
-|PUT   |/api/songs/:songId          |Update song title or artwork|
+|GET   |/api/songs/:songId          |Gets song object          |
+|POST  |/api/songs/:songId          |Creates new song object   |
+|PUT   |/api/songs/:songId          |Updates song title or artwork|
 |DELETE|/api/songs/:songId          |Deletes a song|
 
 # Search API
